@@ -14,12 +14,12 @@ x install ruff
 
 ## Code insight
 
-Total: **768,068** lines of code across **4154** files in the top 5 languages.
+Total: **768,975** lines of code across **4154** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 671,461 | 33,460 | 75,993 | 2055 |
-| Python | 54,671 | 7,029 | 14,606 | 1885 |
+| Rust | 672,356 | 33,452 | 76,055 | 2055 |
+| Python | 54,683 | 7,030 | 14,605 | 1885 |
 | Json | 18,227 | 0 | 10 | 143 |
 | Yaml | 6,948 | 405 | 556 | 40 |
 | Tsx | 5,732 | 174 | 643 | 31 |
@@ -33,27 +33,27 @@ Total: **768,068** lines of code across **4154** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.17.6` (2026-11-19)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 51,955 · **Forks**: 2,825 · **Open issues**: 8,512 · **Contributors**: 1,016
+- **Stars**: 51,976 · **Forks**: 2,830 · **Open issues**: 8,517 · **Contributors**: 1,017
 
 ## Totals (cumulative)
 
-- **Releases**: 437 · **Merged PRs**: 18082 · **Open PRs**: 596 · **Closed issues**: 6775 · **Open issues**: 1737 · **Commits**: 18867
+- **Releases**: 437 · **Merged PRs**: 18118 · **Open PRs**: 599 · **Closed issues**: 6777 · **Open issues**: 1740 · **Commits**: 18900
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 781 | 163 | 26 | 44 | 803 |
-| last60d | 2026-10-09 | 7 | 1245 | 254 | 70 | 73 | 1420 |
-| 90d | 2026-09-09 | 11 | 1652 | 323 | 109 | 108 | 1838 |
-| last180d | 2026-06-11 | 24 | 3210 | 451 | 237 | 210 | 3474 |
-| 360d | 2025-12-13 | 45 | 5610 | 539 | 584 | 369 | 6235 |
-| last720d | 2024-12-18 | 100 | 9803 | 587 | 1884 | 886 | 10016 |
+| 30d | 2026-11-09 | 2 | 803 | 163 | 16 | 42 | 839 |
+| last60d | 2026-10-10 | 6 | 1275 | 255 | 70 | 75 | 1456 |
+| 90d | 2026-09-10 | 11 | 1668 | 322 | 107 | 108 | 1874 |
+| last180d | 2026-06-12 | 23 | 3225 | 453 | 233 | 212 | 3510 |
+| 360d | 2025-12-14 | 45 | 5639 | 542 | 584 | 372 | 6271 |
+| last720d | 2024-12-19 | 100 | 9827 | 590 | 1881 | 886 | 10043 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for ruff lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T09:21:02Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T08:59:13Z._
