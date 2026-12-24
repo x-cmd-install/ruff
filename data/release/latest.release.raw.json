@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 98453,
       "digest": "sha256:1fef0d62c40089acfa20a2fdda6a9479798b7eb4c3fc6657cea8d88c6a7617cc",
-      "download_count": 67,
+      "download_count": 75,
       "created_at": "2026-12-17T17:08:44Z",
       "updated_at": "2026-12-17T17:08:45Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/dist-manifest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9501900,
       "digest": "sha256:4a03725c823daa642e533db3a50b8d76b11149626ec39b0bcc1ad4b356704f5b",
-      "download_count": 25179,
+      "download_count": 29561,
       "created_at": "2026-12-17T17:08:44Z",
       "updated_at": "2026-12-17T17:08:45Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:cc255477361974f710bfc6694c41b82d3e6df2e3c9954e283f879eb50c3a1251",
-      "download_count": 995,
+      "download_count": 1227,
       "created_at": "2026-12-17T17:08:44Z",
       "updated_at": "2026-12-17T17:08:45Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-apple-darwin.tar.gz.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9918919,
       "digest": "sha256:fddc23e264ebc264a3cb9bd756de5790aebf207537a21c29b135e8895dedf6b3",
-      "download_count": 314,
+      "download_count": 369,
       "created_at": "2026-12-17T17:08:44Z",
       "updated_at": "2026-12-17T17:08:46Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-pc-windows-msvc.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:987c7e241357305dee5738419ed969948a1bcf784b8ecbdb2256726851516fd0",
-      "download_count": 543,
+      "download_count": 717,
       "created_at": "2026-12-17T17:08:44Z",
       "updated_at": "2026-12-17T17:08:45Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-pc-windows-msvc.zip.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 9721008,
       "digest": "sha256:331d7d3e4a1c2f2faf54336f796c5b77f31befd57fab370b9eeec02b29c46e19",
-      "download_count": 8519,
+      "download_count": 11824,
       "created_at": "2026-12-17T17:08:45Z",
       "updated_at": "2026-12-17T17:08:46Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:3e21ad0e5ce1a2b7b5022b7dee300d15c29d5867dfe7a639d7f26556eb544d17",
-      "download_count": 1120,
+      "download_count": 1371,
       "created_at": "2026-12-17T17:08:45Z",
       "updated_at": "2026-12-17T17:08:46Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9661261,
       "digest": "sha256:4c2f3c40d424e66fb888fad9b4fdae1f08459f45ddd09bb5b517cbdeac41e2aa",
-      "download_count": 2137,
+      "download_count": 2501,
       "created_at": "2026-12-17T17:08:45Z",
       "updated_at": "2026-12-17T17:08:46Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:da60ef83314118d98ea7db83f750e4b1d88b0d62e040fc5f261c5adc9216887d",
-      "download_count": 594,
+      "download_count": 781,
       "created_at": "2026-12-17T17:08:46Z",
       "updated_at": "2026-12-17T17:08:46Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 9806013,
       "digest": "sha256:be6cc884fd9d0cc7ee2576712597c7e1c02eff5144ab3b8c5e9844a4bc7f5d0b",
-      "download_count": 84,
+      "download_count": 98,
       "created_at": "2026-12-17T17:08:46Z",
       "updated_at": "2026-12-17T17:08:47Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-arm-unknown-linux-musleabihf.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:a950052eb30e191746cf32d74e2e7248f16dfc5819aac6883615a64c85147e2e",
-      "download_count": 506,
+      "download_count": 687,
       "created_at": "2026-12-17T17:08:46Z",
       "updated_at": "2026-12-17T17:08:47Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-arm-unknown-linux-musleabihf.tar.gz.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 9625248,
       "digest": "sha256:5bd70cabf09820e0e8261574830ae2329a57924575dcd7770de3325f67539425",
-      "download_count": 212,
+      "download_count": 253,
       "created_at": "2026-12-17T17:08:46Z",
       "updated_at": "2026-12-17T17:08:47Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-armv7-unknown-linux-gnueabihf.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:619e7ff21bdb9a73db67a84f902f5feb236bfbd51e278870661fd58d379d60c6",
-      "download_count": 638,
+      "download_count": 845,
       "created_at": "2026-12-17T17:08:46Z",
       "updated_at": "2026-12-17T17:08:47Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-armv7-unknown-linux-gnueabihf.tar.gz.sha256"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 9604834,
       "digest": "sha256:2c26ee0ffc05ed3dec37d1d82de70d51c2b036764b6212ac81a5c51fd0a54471",
-      "download_count": 76,
+      "download_count": 89,
       "created_at": "2026-12-17T17:08:47Z",
       "updated_at": "2026-12-17T17:08:48Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-armv7-unknown-linux-musleabihf.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:c33bc6750b9ed727b98189efa29d57de6f3459a199f09189e105c910003d3d45",
-      "download_count": 505,
+      "download_count": 685,
       "created_at": "2026-12-17T17:08:47Z",
       "updated_at": "2026-12-17T17:08:48Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-armv7-unknown-linux-musleabihf.tar.gz.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 9974690,
       "digest": "sha256:2683c47a63884575880caa724caa4f7392f50bdcb9f27bfac17f773ff2772649",
-      "download_count": 124,
+      "download_count": 148,
       "created_at": "2026-12-17T17:08:47Z",
       "updated_at": "2026-12-17T17:08:48Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-i686-pc-windows-msvc.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:8b924418a5813147e21e57ea69076a0c78ccef253c8a84f8a7632dfa114264b8",
-      "download_count": 486,
+      "download_count": 660,
       "created_at": "2026-12-17T17:08:47Z",
       "updated_at": "2026-12-17T17:08:48Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-i686-pc-windows-msvc.zip.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 10364947,
       "digest": "sha256:6d4de2dd5176db58affd0f9f4909e4d9644caa388bab56e803e83d215c02cc31",
-      "download_count": 215,
+      "download_count": 256,
       "created_at": "2026-12-17T17:08:48Z",
       "updated_at": "2026-12-17T17:08:49Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-i686-unknown-linux-gnu.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:7bd1fa6b8fba23cb884e29360fb78a155cb524cbaaa2773d3940b5b26d209aee",
-      "download_count": 647,
+      "download_count": 853,
       "created_at": "2026-12-17T17:08:48Z",
       "updated_at": "2026-12-17T17:08:49Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-i686-unknown-linux-gnu.tar.gz.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 10079445,
       "digest": "sha256:e595f00a2e58d874b44081a538a663b597442fd511e5343851828ca0e9b958a0",
-      "download_count": 81,
+      "download_count": 93,
       "created_at": "2026-12-17T17:08:48Z",
       "updated_at": "2026-12-17T17:08:49Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-i686-unknown-linux-musl.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:30dd5910379e764fcc8901543b6a11ee33f5637a45b6d04056964be5faa5e354",
-      "download_count": 503,
+      "download_count": 682,
       "created_at": "2026-12-17T17:08:49Z",
       "updated_at": "2026-12-17T17:08:49Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-i686-unknown-linux-musl.tar.gz.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 22594,
       "digest": "sha256:2c7dfd91eb6c26ce525e3aea4df299d835d8ffb57020c87844d8dff2ce6b8540",
-      "download_count": 41,
+      "download_count": 49,
       "created_at": "2026-12-17T17:08:49Z",
       "updated_at": "2026-12-17T17:08:49Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-installer.ps1"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 69617,
       "digest": "sha256:f73948b39c25eeb7897bbe7a9f42ef94ab86e494beb6d5d4cfeb1a50c069a7fc",
-      "download_count": 54,
+      "download_count": 64,
       "created_at": "2026-12-17T17:08:49Z",
       "updated_at": "2026-12-17T17:08:49Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-installer.sh"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 11025887,
       "digest": "sha256:840133b2f9e0279871acd231bafb365d8ee05659605b3661358b2c5532eee344",
-      "download_count": 207,
+      "download_count": 244,
       "created_at": "2026-12-17T17:08:49Z",
       "updated_at": "2026-12-17T17:08:51Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-powerpc64le-unknown-linux-gnu.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:d3bd0e6f49ec13b9662abc73a028184ddc8973f9ad620ce549eb3da29de4d245",
-      "download_count": 627,
+      "download_count": 831,
       "created_at": "2026-12-17T17:08:49Z",
       "updated_at": "2026-12-17T17:08:50Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-powerpc64le-unknown-linux-gnu.tar.gz.sha256"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 10212608,
       "digest": "sha256:18b85ebbbcfc734c3328a020aa47ff81ce0717adbf234bee4e58a14fda18eac4",
-      "download_count": 129,
+      "download_count": 153,
       "created_at": "2026-12-17T17:08:50Z",
       "updated_at": "2026-12-17T17:08:51Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-riscv64gc-unknown-linux-gnu.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:71259ef4c13015d9d71e4eac53775af12722bae2b21480f77d958e9d355475b5",
-      "download_count": 557,
+      "download_count": 748,
       "created_at": "2026-12-17T17:08:50Z",
       "updated_at": "2026-12-17T17:08:50Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-riscv64gc-unknown-linux-gnu.tar.gz.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 10660792,
       "digest": "sha256:a7dc20b580d6a2435f6c78ddb2b337e30aa9facd4549e4ea4b03ba420bc5dce3",
-      "download_count": 134,
+      "download_count": 159,
       "created_at": "2026-12-17T17:08:50Z",
       "updated_at": "2026-12-17T17:08:51Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-s390x-unknown-linux-gnu.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:15ddd0ad35b4ee51a6265aa463ce1033ac04bede9b97487194a07265b134714a",
-      "download_count": 548,
+      "download_count": 736,
       "created_at": "2026-12-17T17:08:50Z",
       "updated_at": "2026-12-17T17:08:51Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-s390x-unknown-linux-gnu.tar.gz.sha256"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 10179737,
       "digest": "sha256:5e195932481573e33ff329a081bf115d0f6aa551d81375810e6a23dcdedf6fb4",
-      "download_count": 2508,
+      "download_count": 2983,
       "created_at": "2026-12-17T17:08:51Z",
       "updated_at": "2026-12-17T17:08:52Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-apple-darwin.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:e6fa34dd6f18c5b56d4a396b068b6d2ebf64e6ac1fdf032c0eacba61860a7e89",
-      "download_count": 713,
+      "download_count": 896,
       "created_at": "2026-12-17T17:08:51Z",
       "updated_at": "2026-12-17T17:08:51Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-apple-darwin.tar.gz.sha256"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 10436119,
       "digest": "sha256:ed862f3aa59beac013c20006dc283b2b8db9ffe2eae04d2fbe36e2ada9c2bed0",
-      "download_count": 23602,
+      "download_count": 27753,
       "created_at": "2026-12-17T17:08:51Z",
       "updated_at": "2026-12-17T17:08:55Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-pc-windows-msvc.zip"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:666873ddda14b105ccb9a7904563ba0757003a6f8276be3ff9193c6609840787",
-      "download_count": 664,
+      "download_count": 878,
       "created_at": "2026-12-17T17:08:51Z",
       "updated_at": "2026-12-17T17:08:52Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-pc-windows-msvc.zip.sha256"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 10288236,
       "digest": "sha256:eb8f0373b712c82e328f85665d1db98ca3442c7e3a7bf6ba64bc9cbaaf94d5d5",
-      "download_count": 111441,
+      "download_count": 138034,
       "created_at": "2026-12-17T17:08:52Z",
       "updated_at": "2026-12-17T17:08:53Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-gnu.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 103,
       "digest": "sha256:2ee5b311751598ecd2ab5aee7b2937e235dbbf69788a91457081a13807dfb792",
-      "download_count": 2635,
+      "download_count": 3144,
       "created_at": "2026-12-17T17:08:52Z",
       "updated_at": "2026-12-17T17:08:52Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 10459518,
       "digest": "sha256:fdd7fac9ac7658db5c045c6683438e08e3f524f9bad68ed7e898b96e3915b96e",
-      "download_count": 15133,
+      "download_count": 19341,
       "created_at": "2026-12-17T17:08:52Z",
       "updated_at": "2026-12-17T17:08:53Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-musl.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:7f945e8b19215c32f6b703d4a475101fc70d29ffbaeddf284a35414dfe41bd3c",
-      "download_count": 728,
+      "download_count": 820,
       "created_at": "2026-12-17T17:08:52Z",
       "updated_at": "2026-12-17T17:08:53Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-musl.tar.gz.sha256"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 1830,
       "digest": "sha256:e0297474a0d9eb9cb9a51ae698904b2b0160f4bee7253dca261047dea1d9cb12",
-      "download_count": 99,
+      "download_count": 126,
       "created_at": "2026-12-17T17:08:52Z",
       "updated_at": "2026-12-17T17:08:53Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/sha256.sum"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 15867665,
       "digest": "sha256:82306349ee9bd3229e85bc2f9f506a4ddb792da614584b84e0d8b28663b3157e",
-      "download_count": 56,
+      "download_count": 64,
       "created_at": "2026-12-17T17:08:53Z",
       "updated_at": "2026-12-17T17:08:54Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/source.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 81,
       "digest": "sha256:8a8d7abd4a4c5b3d61de3a321914ad3cb53952c37c0339199faadc0f94d148ee",
-      "download_count": 81,
+      "download_count": 95,
       "created_at": "2026-12-17T17:08:53Z",
       "updated_at": "2026-12-17T17:08:53Z",
       "browser_download_url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/source.tar.gz.sha256"
