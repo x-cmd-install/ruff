@@ -38,22 +38,22 @@ Total: **767,368** lines of code across **4172** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 52,081 · **Forks**: 2,853 · **Open issues**: 8,540 · **Contributors**: 1,030
+- **Stars**: 52,130 · **Forks**: 2,860 · **Open issues**: 8,540 · **Contributors**: 1,030
 
 ## Totals (cumulative)
 
-- **Releases**: 439 · **Merged PRs**: 18481 · **Open PRs**: 623 · **Closed issues**: 6805 · **Open issues**: 1735 · **Commits**: 19261
+- **Releases**: 439 · **Merged PRs**: 18481 · **Open PRs**: 632 · **Closed issues**: 6805 · **Open issues**: 1735 · **Commits**: 19261
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 740 | 153 | 19 | 31 | 853 |
-| last60d | 2026-10-25 | 6 | 1418 | 249 | 62 | 63 | 1608 |
-| 90d | 2026-09-25 | 10 | 1800 | 323 | 105 | 99 | 2020 |
-| last180d | 2026-06-27 | 22 | 3272 | 469 | 235 | 204 | 3595 |
-| 360d | 2025-12-29 | 46 | 5777 | 563 | 572 | 363 | 6472 |
-| last720d | 2025-01-03 | 100 | 10089 | 614 | 1857 | 878 | 10308 |
+| 30d | 2026-11-25 | 2 | 716 | 162 | 18 | 31 | 853 |
+| last60d | 2026-10-26 | 6 | 1405 | 255 | 60 | 63 | 1608 |
+| 90d | 2026-09-26 | 10 | 1792 | 332 | 103 | 98 | 2020 |
+| last180d | 2026-06-28 | 22 | 3265 | 478 | 233 | 204 | 3595 |
+| 360d | 2025-12-30 | 46 | 5761 | 572 | 572 | 363 | 6472 |
+| last720d | 2025-01-04 | 100 | 10081 | 623 | 1851 | 877 | 10296 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for ruff lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T04:28:01Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T04:07:13Z._
