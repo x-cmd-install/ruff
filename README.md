@@ -38,22 +38,22 @@ Total: **768,050** lines of code across **4174** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 52,264 · **Forks**: 2,879 · **Open issues**: 8,541 · **Contributors**: 1,030
+- **Stars**: 52,288 · **Forks**: 2,882 · **Open issues**: 8,545 · **Contributors**: 1,029
 
 ## Totals (cumulative)
 
-- **Releases**: 439 · **Merged PRs**: 18485 · **Open PRs**: 642 · **Closed issues**: 6805 · **Open issues**: 1736 · **Commits**: 19265
+- **Releases**: 439 · **Merged PRs**: 18485 · **Open PRs**: 654 · **Closed issues**: 6805 · **Open issues**: 1740 · **Commits**: 19265
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 669 | 168 | 15 | 27 | 638 |
-| last60d | 2026-10-29 | 5 | 1355 | 258 | 57 | 64 | 1489 |
-| 90d | 2026-09-29 | 10 | 1765 | 339 | 100 | 96 | 1959 |
-| last180d | 2026-07-01 | 22 | 3224 | 488 | 230 | 202 | 3535 |
-| 360d | 2026-01-02 | 46 | 5746 | 581 | 569 | 360 | 6385 |
-| last720d | 2025-01-07 | 99 | 10043 | 633 | 1832 | 870 | 10271 |
+| 30d | 2026-11-29 | 2 | 651 | 178 | 15 | 30 | 638 |
+| last60d | 2026-10-30 | 5 | 1344 | 270 | 55 | 67 | 1489 |
+| 90d | 2026-09-30 | 10 | 1743 | 349 | 100 | 100 | 1959 |
+| last180d | 2026-07-02 | 22 | 3219 | 500 | 230 | 204 | 3535 |
+| 360d | 2026-01-03 | 46 | 5740 | 593 | 568 | 364 | 6385 |
+| last720d | 2025-01-08 | 99 | 10021 | 645 | 1829 | 873 | 10253 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for ruff lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T04:11:51Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T05:31:44Z._
