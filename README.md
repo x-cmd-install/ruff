@@ -38,22 +38,22 @@ Total: **768,050** lines of code across **4174** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 52,288 · **Forks**: 2,882 · **Open issues**: 8,545 · **Contributors**: 1,029
+- **Stars**: 52,315 · **Forks**: 2,883 · **Open issues**: 8,547 · **Contributors**: 1,029
 
 ## Totals (cumulative)
 
-- **Releases**: 439 · **Merged PRs**: 18485 · **Open PRs**: 654 · **Closed issues**: 6805 · **Open issues**: 1740 · **Commits**: 19265
+- **Releases**: 439 · **Merged PRs**: 18485 · **Open PRs**: 664 · **Closed issues**: 6805 · **Open issues**: 1742 · **Commits**: 19265
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 651 | 178 | 15 | 30 | 638 |
-| last60d | 2026-10-30 | 5 | 1344 | 270 | 55 | 67 | 1489 |
-| 90d | 2026-09-30 | 10 | 1743 | 349 | 100 | 100 | 1959 |
-| last180d | 2026-07-02 | 22 | 3219 | 500 | 230 | 204 | 3535 |
-| 360d | 2026-01-03 | 46 | 5740 | 593 | 568 | 364 | 6385 |
-| last720d | 2025-01-08 | 99 | 10021 | 645 | 1829 | 873 | 10253 |
+| 30d | 2026-11-30 | 2 | 623 | 183 | 14 | 32 | 638 |
+| last60d | 2026-10-31 | 5 | 1339 | 278 | 55 | 68 | 1489 |
+| 90d | 2026-10-01 | 10 | 1722 | 354 | 98 | 100 | 1959 |
+| last180d | 2026-07-03 | 22 | 3214 | 510 | 229 | 206 | 3535 |
+| 360d | 2026-01-04 | 46 | 5729 | 603 | 568 | 366 | 6385 |
+| last720d | 2025-01-09 | 99 | 10009 | 655 | 1819 | 875 | 10237 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for ruff lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T05:31:44Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T04:30:19Z._
