@@ -33,27 +33,27 @@ Total: **768,050** lines of code across **4174** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.17.8` (2026-12-17)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-30
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 52,315 · **Forks**: 2,883 · **Open issues**: 8,547 · **Contributors**: 1,029
+- **Stars**: 52,340 · **Forks**: 2,885 · **Open issues**: 8,550 · **Contributors**: 1,029
 
 ## Totals (cumulative)
 
-- **Releases**: 439 · **Merged PRs**: 18485 · **Open PRs**: 664 · **Closed issues**: 6805 · **Open issues**: 1742 · **Commits**: 19265
+- **Releases**: 439 · **Merged PRs**: 18489 · **Open PRs**: 668 · **Closed issues**: 6806 · **Open issues**: 1744 · **Commits**: 19269
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 623 | 183 | 14 | 32 | 638 |
-| last60d | 2026-10-31 | 5 | 1339 | 278 | 55 | 68 | 1489 |
-| 90d | 2026-10-01 | 10 | 1722 | 354 | 98 | 100 | 1959 |
-| last180d | 2026-07-03 | 22 | 3214 | 510 | 229 | 206 | 3535 |
-| 360d | 2026-01-04 | 46 | 5729 | 603 | 568 | 366 | 6385 |
-| last720d | 2025-01-09 | 99 | 10009 | 655 | 1819 | 875 | 10237 |
+| 30d | 2026-12-01 | 2 | 609 | 183 | 14 | 34 | 642 |
+| last60d | 2026-11-01 | 5 | 1330 | 282 | 54 | 69 | 1493 |
+| 90d | 2026-10-02 | 9 | 1722 | 356 | 95 | 99 | 1963 |
+| last180d | 2026-07-04 | 22 | 3213 | 514 | 228 | 208 | 3539 |
+| 360d | 2026-01-05 | 46 | 5713 | 606 | 566 | 367 | 6389 |
+| last720d | 2025-01-10 | 98 | 9998 | 659 | 1814 | 874 | 10214 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for ruff lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:30:19Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:39:20Z._
